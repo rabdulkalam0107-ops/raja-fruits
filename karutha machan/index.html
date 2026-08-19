@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123d2b">
+  <title>Raja Fruits | Freshness delivered</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="loginPage" class="login-page">
+    <section class="login-visual">
+      <div class="brand-lockup"><span class="brand-mark">R</span><span>RAJA <em>FRUITS</em></span></div>
+      <div class="visual-copy">
+        <p class="eyebrow">FROM MADURAI, WITH LOVE</p>
+        <h1>Freshness that<br><span>feels like home.</span></h1>
+        <p class="visual-subtitle">Handpicked fruits, delivered from Mattuthavani market to your doorstep.</p>
+      </div>
+      <div class="visual-fruit fruit-one">🍊</div>
+      <div class="visual-fruit fruit-two">🍎</div>
+      <div class="visual-fruit fruit-three">🍌</div>
+      <div class="market-stamp"><strong>100%</strong><span>FRESH<br>GUARANTEE</span></div>
+      <p class="visual-footer">MATTUTHAVANI · MADURAI</p>
+    </section>
+    <section class="login-panel">
+      <div class="login-content">
+        <div class="mobile-brand"><span class="brand-mark">R</span><span>RAJA <em>FRUITS</em></span></div>
+        <div class="login-heading">
+          <p class="eyebrow">WELCOME BACK</p>
+          <h2>Good fruit<br><span>starts here.</span></h2>
+          <p>Sign in to continue shopping fresh.</p>
+        </div>
+        <form id="loginForm" class="login-form">
+          <label for="username">Username</label>
+          <div class="input-wrap"><span class="input-icon">◎</span><input id="username" type="text" placeholder="Enter your username" autocomplete="username" required></div>
+          <label for="password">Password</label>
+          <div class="input-wrap"><span class="input-icon">⌁</span><input id="password" type="password" placeholder="Enter your password" autocomplete="current-password" required><button type="button" class="password-toggle" id="togglePassword" aria-label="Show password">SHOW</button></div>
+          <div class="form-options"><label class="remember"><input type="checkbox" checked><span>Remember me</span></label><a href="#" id="forgotLink">Forgot password?</a></div>
+          <button class="primary-button" type="submit">Login <span>→</span></button>
+          <p id="loginMessage" class="login-message" role="alert"></p>
+        </form>
+        <p class="login-note">New to Raja Fruits? <a href="#" id="createAccount">Create an account</a></p>
+      </div>
+      <p class="copyright">© 2024 Raja Fruits · Mattuthavani, Madurai</p>
+    </section>
+  </main>
+
+  <div id="signupModal" class="signup-modal" aria-hidden="true">
+    <div class="signup-card" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+      <button id="closeSignup" class="signup-close" type="button" aria-label="Close sign up options">×</button>
+      <p class="eyebrow">JOIN RAJA FRUITS</p>
+      <h2 id="signupTitle">Create your account</h2>
+      <p class="signup-subtitle">Choose an account to get started with fresh deliveries.</p>
+      <div id="socialOptions" class="social-options">
+        <button class="social-button google" type="button" data-provider="Google"><span>G</span>Sign up with Google</button>
+        <button class="social-button facebook" type="button" data-provider="Facebook"><span>f</span>Sign up with Facebook</button>
+        <button class="social-button apple" type="button" data-provider="Apple"><span>●</span>Sign up with Apple</button>
+      </div>
+      <form id="socialSignupForm" class="social-signup-form">
+        <p class="selected-provider">Continue with <strong id="selectedProvider">Google</strong></p>
+        <label for="socialEmail">Email address</label>
+        <input id="socialEmail" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <label for="socialPassword">Password</label>
+        <div class="social-password-wrap"><input id="socialPassword" type="password" placeholder="Create a password" autocomplete="new-password" required><button id="toggleSocialPassword" type="button">SHOW</button></div>
+        <button class="primary-button" type="submit">Create account <span>→</span></button>
+        <button id="backToProviders" class="back-providers" type="button">← Choose another account</button>
+        <p id="socialSignupMessage" class="social-signup-message" role="alert"></p>
+      </form>
+      <p class="signup-terms">By continuing, you agree to Raja Fruits' terms and privacy policy.</p>
+    </div>
+  </div>
+
+  <main id="shopPage" class="shop-page hidden">
+    <header class="site-header">
+      <a class="header-brand" href="#"><span class="brand-mark">R</span><span>RAJA <em>FRUITS</em></span></a>
+      <nav class="desktop-nav"><a class="active" href="#shop">Shop</a><a href="#offers">Today's picks</a><a href="#about">Our story</a></nav>
+      <div class="header-actions"><button class="location-pill" type="button">⌖ <span>Mattuthavani, Madurai</span></button><button id="cartButton" class="cart-button" type="button" aria-label="Open cart"><span class="cart-icon">□</span><span class="cart-label">Cart</span><b id="cartCount">0</b></button><button id="logoutButton" class="logout-button" type="button" aria-label="Log out">↗</button></div>
+    </header>
+    <section class="shop-hero" id="shop">
+      <div class="hero-copy"><p class="eyebrow">THE GOODNESS OF NATURE</p><h1>Make every day<br><span>a little fresher.</span></h1><p>Seasonal, handpicked fruits from our market to your kitchen.</p><div class="hero-actions"><a class="primary-button" href="#catalog">Shop fresh fruits <span>→</span></a><span class="delivery-note"><strong>◷</strong> Same-day delivery<br><small>within Madurai</small></span></div></div>
+      <div class="hero-basket"><div class="leaf leaf-a">✦</div><div class="hero-oranges">🍊</div><div class="hero-apple">🍎</div><div class="hero-banana">🍌</div><div class="hero-grapes">🍇</div><div class="hero-pineapple">🍍</div><div class="basket-shadow"></div></div>
+    </section>
+    <section class="catalog-section" id="catalog">
+      <div class="section-heading"><div><p class="eyebrow">PICKED FOR YOU</p><h2>Fresh from the market</h2></div><div class="catalog-tools"><div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search fruits..."></div><select id="categoryFilter" aria-label="Filter fruits"><option value="all">All fruits</option><option value="popular">Popular</option><option value="seasonal">Seasonal</option></select></div></div>
+      <div id="fruitGrid" class="fruit-grid"></div>
+    </section>
+    <section class="trust-strip"><div><strong>✦</strong><span><b>Farm fresh</b>Picked every morning</span></div><div><strong>◷</strong><span><b>Fast delivery</b>At your doorstep today</span></div><div><strong>♡</strong><span><b>Quality promise</b>Love every bite</span></div></section>
+    <footer id="about"><div class="footer-brand"><span class="brand-mark">R</span><span>RAJA <em>FRUITS</em></span></div><p>Good fruit. Good mood.<br>Mattuthavani, Madurai</p><span>© 2024 Raja Fruits</span></footer>
+  </main>
+
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true"><div class="drawer-header"><div><p class="eyebrow">YOUR BASKET</p><h2>Fresh picks</h2></div><button id="closeCart" class="close-button" aria-label="Close cart">×</button></div><div id="cartItems" class="cart-items"></div><div id="emptyCart" class="empty-cart"><span>🧺</span><p>Your basket is waiting.</p><small>Add something fresh to get started.</small></div><div class="cart-summary"><div><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><button id="checkoutButton" class="primary-button" type="button">Proceed to checkout <span>→</span></button><small>Free delivery on orders above ₹499</small></div></aside>
+  <div id="drawerOverlay" class="drawer-overlay"></div>
+  <div id="paymentModal" class="payment-modal" aria-hidden="true">
+    <div class="payment-card" role="dialog" aria-modal="true" aria-labelledby="paymentTitle">
+      <button id="closePayment" class="signup-close" type="button" aria-label="Close payment options">×</button>
+      <p class="eyebrow">SECURE CHECKOUT</p>
+      <h2 id="paymentTitle">Choose payment method</h2>
+      <p class="payment-subtitle">Your fresh order total is <strong id="paymentTotal">₹0</strong></p>
+      <div class="payment-options">
+        <button class="payment-button gpay" type="button" data-payment="Google Pay"><span class="payment-logo">G</span><span><b>Google Pay</b><small>Pay securely with UPI</small></span><strong>›</strong></button>
+        <button class="payment-button phonepe" type="button" data-payment="PhonePe"><span class="payment-logo">पे</span><span><b>PhonePe</b><small>Fast UPI payment</small></span><strong>›</strong></button>
+        <button class="payment-button cash" type="button" data-payment="Cash on Delivery"><span class="payment-logo">₹</span><span><b>Cash on Delivery</b><small>Pay when your fruits arrive</small></span><strong>›</strong></button>
+      </div>
+      <p class="payment-note">🔒 Your payment details are protected.</p>
+    </div>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
